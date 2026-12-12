@@ -16,9 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:#0F172A;background:#ffffff;-webkit-font-smoothing:antialiased}
 a{color:#0B6E82}a:hover{color:#08515F}
@@ -145,20 +143,21 @@ a{color:#0B6E82}a:hover{color:#08515F}
 </script>
 <script src="/track.js" defer></script>
 <style>.hph{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;box-sizing:border-box;font-size:15px;font-weight:500;color:#0B6E82;text-decoration:none;white-space:nowrap}.hph:hover{color:#08515F}@media (max-width:1160px){.hph span{display:none}}@media (max-width:800px){.hph{width:44px;justify-content:center;padding:0;border:1px solid #E2E8F0;border-radius:10px}}</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="width: 100%; background: #ffffff">
+<div class="s12">
 
-<header style="background: #ffffff; border-bottom: 1px solid #E6EDF0; position: relative; z-index: 5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
-<a href="/" style="display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: #0F172A">
+<header class="s13">
+<div class="s14">
+<a class="s15" href="/">
 <svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#1A9AB0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#1A9AB0" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em">Birdhouse</span><span style="font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #0B6E82">Property Management</span></span>
+<span class="s6"><span class="s16">Birdhouse</span><span class="s17">Property Management</span></span>
 </a>
 <a class="hph" href="tel:+13162472260" aria-label="Call Birdhouse at 316-247-2260"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>316-247-2260</span></a>
 <button class="mt" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
-<nav id="site-nav" aria-label="Main" style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap">
+<nav class="s18" id="site-nav" aria-label="Main">
 <a class="nl" href="/pricing">Pricing</a>
 <a class="nl" href="/about">About Us</a>
 <a class="nl" href="/blog">Blog</a>
@@ -186,20 +185,20 @@ a{color:#0B6E82}a:hover{color:#08515F}
 <a href="/vendors#portal">Vendor portal</a>
 </div>
 </div>
-<a class="btn" href="/contact" aria-current="page" style="margin-left: 8px">Contact Us</a>
+<a class="btn s19" href="/contact" aria-current="page">Contact Us</a>
 </nav>
 </div>
 </header>
 <script>(function(){var h=document.querySelector('header'),b=h&&h.querySelector('.mt');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Menu');});})();</script>
 <main id="main">
 
-<section style="background: #F4FAFB; border-bottom: 1px solid #E6EDF0">
+<section class="s27">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Contact us</p>
-<h1 style="margin: 0; font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1.05; font-weight: 300; letter-spacing: -0.03em">Let's talk about your Wichita rental.</h1>
-<p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.6; font-weight: 300; color: #475569">Questions about managing your home, a rental you saw, or your current lease. A real person will get back to you.</p>
+<p class="s9">Contact us</p>
+<h1 class="s70">Let's talk about your Wichita rental.</h1>
+<p class="s61">Questions about managing your home, a rental you saw, or your current lease. A real person will get back to you.</p>
 </div>
-<div style="max-width: 1100px; margin: 0 auto; padding: 0 24px 64px"><img src="/images/all-star-sports-sign.jpg" alt="All Star Sports neon sign in Wichita" width="1600" height="686" loading="lazy" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 60px rgba(15,31,42,0.12)"></div>
+<div class="s62"><img class="s63" src="/images/all-star-sports-sign-1600.webp" srcset="/images/all-star-sports-sign-800.webp 800w, /images/all-star-sports-sign-1600.webp 1600w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" alt="All Star Sports neon sign in Wichita" width="1600" height="686" loading="lazy"></div>
 </section>
 
 <section>
@@ -211,31 +210,31 @@ a{color:#0B6E82}a:hover{color:#08515F}
 <label class="fld">Email<input type="email" required name="email" autocomplete="email"></label>
 <label class="fld">Phone<input type="tel" name="phone" autocomplete="tel"></label>
 <label class="fld">I am a…<select name="audience"><option>Property owner</option><option>Current resident</option><option>Prospective resident</option><option>Other</option></select></label>
-<label class="fld" style="grid-column: 1 / -1">Message<textarea required name="message"></textarea></label>
-<div style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span style="font-size: 13px; color: #64748B">Residents: submit repairs through the resident portal.</span><button class="btn" type="submit">Send message</button></div>
+<label class="fld s28">Message<textarea required name="message"></textarea></label>
+<div style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span class="s29">Residents: submit repairs through the resident portal.</span><button class="btn" type="submit">Send message</button></div>
 </form>
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #64748B">Phone</span><a href="tel:+13162472260" style="font-size: 17px; font-weight: 500; text-decoration: none">316-247-2260</a></div></div>
-<div style="display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #64748B">Email</span><a href="mailto:contact@birdhouse-management.com" style="font-size: 17px; font-weight: 500; text-decoration: none">contact@birdhouse-management.com</a></div></div>
-<div style="display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #64748B">Office hours</span><span style="font-size: 17px; font-weight: 500">Monday–Friday, 9am–5pm</span><span style="font-size: 15px; color: #475569">Emergency maintenance: 316-247-2260</span></div></div>
+<div class="s105"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></div><div class="s1"><span class="s29">Phone</span><a href="tel:+13162472260" style="font-size: 17px; font-weight: 500; text-decoration: none">316-247-2260</a></div></div>
+<div class="s105"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></div><div class="s1"><span class="s29">Email</span><a href="mailto:contact@birdhouse-management.com" style="font-size: 17px; font-weight: 500; text-decoration: none">contact@birdhouse-management.com</a></div></div>
+<div class="s105"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><div class="s1"><span class="s29">Office hours</span><span class="s95">Monday–Friday, 9am–5pm</span><span style="font-size: 15px; color: #475569">Emergency maintenance: 316-247-2260</span></div></div>
 </div>
 </div>
 </section>
 
 </main>
 
-<footer style="background: #0F1F2A; color: #CBD5E1">
-<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; gap: 10px"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 18px; font-weight: 500; color: #ffffff">Birdhouse</span><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #9BE0EA">Property Management</span></span></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #AAB8C5">Locally owned residential property management in Wichita, Kansas.</p>
+<footer class="s20">
+<div class="s21">
+<div class="s22">
+<div class="s11"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span class="s6"><span class="s23">Birdhouse</span><span class="s24">Property Management</span></span></div>
+<p class="s25">Locally owned residential property management in Wichita, Kansas.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
+<div class="s1"><span class="s3">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
+<div class="s1"><span class="s3">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
+<div class="s1"><span class="s3">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
 <a class="fl" href="/blog">Blog</a></div>
 </div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #1F3542; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #94A3B8">
+<div class="s26">
 <span>© 2026 Birdhouse Property Management LLC</span>
 <span>Equal Housing Opportunity</span>
 </div>

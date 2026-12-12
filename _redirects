@@ -3,3 +3,7 @@
 /resident-portal       https://birdhousemanagement.appfolio.com/connect/users/sign_in  302
 /application-criteria  /residents#faq                                                   301
 /services              /owners                                                          301
+
+# Blog posts moved under /blog/ (Dec 2026)
+/wichita-investing               /blog/wichita-investing                301
+/deal-room-turnkey-rental-110k   /blog/deal-room-turnkey-rental-110k    301

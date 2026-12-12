@@ -16,9 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:#0F172A;background:#ffffff;-webkit-font-smoothing:antialiased}
 a{color:#0B6E82}a:hover{color:#08515F}
@@ -147,25 +145,26 @@ a{color:#0B6E82}a:hover{color:#08515F}
 </script>
 <script src="/track.js" defer></script>
 <style>.hph{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;box-sizing:border-box;font-size:15px;font-weight:500;color:#0B6E82;text-decoration:none;white-space:nowrap}.hph:hover{color:#08515F}@media (max-width:1160px){.hph span{display:none}}@media (max-width:800px){.hph{width:44px;justify-content:center;padding:0;border:1px solid #E2E8F0;border-radius:10px}}</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="width: 100%; background: #ffffff">
+<div class="s12">
 
-<header style="background: #ffffff; border-bottom: 1px solid #E6EDF0; position: relative; z-index: 5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
-<a href="/" style="display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: #0F172A">
+<header class="s13">
+<div class="s14">
+<a class="s15" href="/">
 <svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#1A9AB0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#1A9AB0" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em">Birdhouse</span><span style="font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #0B6E82">Property Management</span></span>
+<span class="s6"><span class="s16">Birdhouse</span><span class="s17">Property Management</span></span>
 </a>
 <a class="hph" href="tel:+13162472260" aria-label="Call Birdhouse at 316-247-2260"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>316-247-2260</span></a>
 <button class="mt" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
-<nav id="site-nav" aria-label="Main" style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap">
+<nav class="s18" id="site-nav" aria-label="Main">
 <a class="nl" href="/pricing">Pricing</a>
 <a class="nl" href="/about">About Us</a>
 <a class="nl" href="/blog">Blog</a>
 <div class="dd">
-<a class="nl" href="/owners" aria-current="page" style="color: #0F172A; font-weight: 500">Owners Hub <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></a>
+<a class="nl s35" href="/owners" aria-current="page">Owners Hub <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></a>
 <div class="ddm">
 <a href="/owners">Services overview</a>
 <a href="/rental-analysis">Free rental analysis</a>
@@ -188,102 +187,102 @@ a{color:#0B6E82}a:hover{color:#08515F}
 <a href="/vendors#portal">Vendor portal</a>
 </div>
 </div>
-<a class="btn" href="/contact" style="margin-left: 8px">Contact Us</a>
+<a class="btn s19" href="/contact">Contact Us</a>
 </nav>
 </div>
 </header>
 <script>(function(){var h=document.querySelector('header'),b=h&&h.querySelector('.mt');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Menu');});})();</script>
 <main id="main">
 
-<section style="background: #F4FAFB; border-bottom: 1px solid #E6EDF0">
+<section class="s27">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Owners Hub</p>
-<h1 style="margin: 0; font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1.05; font-weight: 300; letter-spacing: -0.03em">Everything your Wichita rental needs, under one roof.</h1>
-<p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.6; font-weight: 300; color: #475569">From finding the right resident to the year-end 1099, here's exactly what we do.</p>
+<p class="s9">Owners Hub</p>
+<h1 class="s70">Everything your Wichita rental needs, under one roof.</h1>
+<p class="s61">From finding the right resident to the year-end 1099, here's exactly what we do.</p>
 </div>
-<div style="display: flex; gap: 12px; flex-wrap: wrap">
-<a class="btn" href="/rental-analysis" style="min-height: 52px; padding: 0 26px">Free rental analysis</a>
-<a class="btn2" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" style="min-height: 52px; padding: 0 26px" target="_blank" rel="noopener">Owner portal login ↗</a>
+<div class="s60">
+<a class="btn s10" href="/rental-analysis">Free rental analysis</a>
+<a class="btn2 s10" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal login ↗</a>
 </div>
 </div>
-<div style="max-width: 1100px; margin: 0 auto; padding: 0 24px 64px"><img src="/images/wichita-skyline-dusk.jpg" alt="Downtown Wichita skyline along the Arkansas River at dusk" width="1600" height="686" loading="lazy" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 60px rgba(15,31,42,0.12)"></div>
+<div class="s62"><img class="s63" src="/images/wichita-skyline-dusk-1600.webp" srcset="/images/wichita-skyline-dusk-800.webp 800w, /images/wichita-skyline-dusk-1600.webp 1600w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" alt="Downtown Wichita skyline along the Arkansas River at dusk" width="1600" height="686" loading="lazy"></div>
 </section>
 
 <section>
 <div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 96px">
 
 <div class="svc">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></div><div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.01em">Leasing &amp; marketing</h2><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Get the right resident in, fast.</p><a href="/services/leasing" style="font-size: 15px; font-weight: 500; text-decoration: none">More on leasing →</a></div></div>
-<ul style="flex: 2 1 520px; min-width: 0"><li>Rent pricing from local comparables</li><li>Professional photos and listing copy</li><li>Syndication to major rental sites</li><li>Scheduled and self-guided showings</li><li>Online applications</li><li>Lease preparation and e-signing</li></ul>
+<div class="s89"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></div><div class="s90"><h2 class="s91">Leasing &amp; marketing</h2><p class="s8">Get the right resident in, fast.</p><a class="s65" href="/services/leasing">More on leasing →</a></div></div>
+<ul class="s92"><li>Rent pricing from local comparables</li><li>Professional photos and listing copy</li><li>Syndication to major rental sites</li><li>Scheduled and self-guided showings</li><li>Online applications</li><li>Lease preparation and e-signing</li></ul>
 </div>
 
 <div class="svc">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div><div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.01em">Tenant screening</h2><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Written criteria, applied the same way every time.</p><a href="/services/tenant-screening" style="font-size: 15px; font-weight: 500; text-decoration: none">More on screening →</a></div></div>
-<ul style="flex: 2 1 520px; min-width: 0"><li>Credit and background checks</li><li>Income and employment verification</li><li>Rental history and landlord references</li><li>Fair Housing–compliant criteria</li></ul>
+<div class="s89"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div><div class="s90"><h2 class="s91">Tenant screening</h2><p class="s8">Written criteria, applied the same way every time.</p><a class="s65" href="/services/tenant-screening">More on screening →</a></div></div>
+<ul class="s92"><li>Credit and background checks</li><li>Income and employment verification</li><li>Rental history and landlord references</li><li>Fair Housing–compliant criteria</li></ul>
 </div>
 
 <div class="svc">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-3.9 5L4 16v4h4l7-7.1A4 4 0 1 0 15 4z"></path></svg></div><div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.01em">Maintenance</h2><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Repairs handled without the phone tag.</p><a href="/services/maintenance" style="font-size: 15px; font-weight: 500; text-decoration: none">More on maintenance →</a></div></div>
-<ul style="flex: 2 1 520px; min-width: 0"><li>Online requests with photos</li><li>Vetted, insured local vendors</li><li>Owner approval for larger repairs</li><li>Emergency line for after-hours issues</li><li>Move-in and move-out inspections</li><li>Preventive maintenance reminders</li></ul>
+<div class="s89"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-3.9 5L4 16v4h4l7-7.1A4 4 0 1 0 15 4z"></path></svg></div><div class="s90"><h2 class="s91">Maintenance</h2><p class="s8">Repairs handled without the phone tag.</p><a class="s65" href="/services/maintenance">More on maintenance →</a></div></div>
+<ul class="s92"><li>Online requests with photos</li><li>Vetted, insured local vendors</li><li>Owner approval for larger repairs</li><li>Emergency line for after-hours issues</li><li>Move-in and move-out inspections</li><li>Preventive maintenance reminders</li></ul>
 </div>
 
 <div class="svc">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></div><div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.01em">Rent &amp; reporting</h2><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Know where every dollar went.</p><a href="/services/rent-collection" style="font-size: 15px; font-weight: 500; text-decoration: none">More on rent and reporting →</a></div></div>
-<ul style="flex: 2 1 520px; min-width: 0"><li>Online rent payments</li><li>Late-fee enforcement</li><li>Direct deposit to your bank</li><li>Monthly owner statements</li><li>Year-end 1099 and reports</li><li>Documents in your owner portal</li></ul>
+<div class="s89"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></div><div class="s90"><h2 class="s91">Rent &amp; reporting</h2><p class="s8">Know where every dollar went.</p><a class="s65" href="/services/rent-collection">More on rent and reporting →</a></div></div>
+<ul class="s92"><li>Online rent payments</li><li>Late-fee enforcement</li><li>Direct deposit to your bank</li><li>Monthly owner statements</li><li>Year-end 1099 and reports</li><li>Documents in your owner portal</li></ul>
 </div>
 
 <div class="svc">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; gap: 16px; align-items: flex-start"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"></path></svg></div><div style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.01em">Eviction coverage</h2><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Rare, but covered when it happens.</p><a href="/services/eviction-coverage" style="font-size: 15px; font-weight: 500; text-decoration: none">More on eviction coverage →</a></div></div>
-<ul style="flex: 2 1 520px; min-width: 0"><li>Notices served correctly under Kansas law</li><li>Court filings and hearing attendance</li><li>Coordination with local attorneys</li></ul>
+<div class="s89"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"></path></svg></div><div class="s90"><h2 class="s91">Eviction coverage</h2><p class="s8">Rare, but covered when it happens.</p><a class="s65" href="/services/eviction-coverage">More on eviction coverage →</a></div></div>
+<ul class="s92"><li>Notices served correctly under Kansas law</li><li>Court filings and hearing attendance</li><li>Coordination with local attorneys</li></ul>
 </div>
 
-<p style="margin: 0; padding-top: 32px; border-top: 1px solid #E6EDF0; font-size: 15px; line-height: 1.6; color: #475569">Also: <a href="/services/single-family-home-management" style="font-weight: 500; text-decoration: none">single-family home management</a> and <a href="/services/leasing-only" style="font-weight: 500; text-decoration: none">leasing-only service</a>.</p>
+<p style="margin: 0; padding-top: 32px; border-top: 1px solid #E6EDF0; font-size: 15px; line-height: 1.6; color: #475569">Also: <a class="s2" href="/services/single-family-home-management">single-family home management</a> and <a class="s2" href="/services/leasing-only">leasing-only service</a>.</p>
 
 </div>
 </section>
 
-<section id="guarantees" style="background: #F4FAFB; border-top: 1px solid #E6EDF0; border-bottom: 1px solid #E6EDF0">
-<div style="max-width: 1000px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px"><p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Our guarantees</p><h2 style="margin: 0; font-size: 36px; line-height: 1.12; font-weight: 300; letter-spacing: -0.02em">Written into every management agreement.</h2><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">These aren't marketing promises. They're in the contract you sign.</p></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">60-Day Money-Back Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Not satisfied in the first 60 days? Tell us in writing and we refund the management fees collected, up to $500.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">21-Day Leasing Goal</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">We aim to lease every rent-ready home within 21 days. That's our average.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">Leasing Fee Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If a resident we placed is evicted for nonpayment in the first 12 months, we waive the leasing fee on the next resident.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">$500 Eviction Assurance Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If a resident we placed must be evicted in the first 12 months, we pay up to $500 of the eviction fees and costs.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">$1,000 Pet Protection Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If an approved resident's pet causes damage beyond the security deposit, we pay for repairs up to $1,000.</p></div></div>
+<section class="s83" id="guarantees">
+<div class="s108">
+<div class="s98"><p class="s9">Our guarantees</p><h2 class="s87">Written into every management agreement.</h2><p class="s66">These aren't marketing promises. They're in the contract you sign.</p></div>
+<div class="s109">
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">60-Day Money-Back Guarantee</h3><p class="s8">Not satisfied in the first 60 days? Tell us in writing and we refund the management fees collected, up to $500.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">21-Day Leasing Goal</h3><p class="s8">We aim to lease every rent-ready home within 21 days. That's our average.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">Leasing Fee Guarantee</h3><p class="s8">If a resident we placed is evicted for nonpayment in the first 12 months, we waive the leasing fee on the next resident.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">$500 Eviction Assurance Guarantee</h3><p class="s8">If a resident we placed must be evicted in the first 12 months, we pay up to $500 of the eviction fees and costs.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">$1,000 Pet Protection Guarantee</h3><p class="s8">If an approved resident's pet causes damage beyond the security deposit, we pay for repairs up to $1,000.</p></div></div>
 </div>
-<p style="margin: 0"><a href="/pricing#guarantees" style="font-size: 15px; font-weight: 500; text-decoration: none">See full pricing and guarantee terms →</a></p>
+<p class="s33"><a class="s65" href="/pricing#guarantees">See full pricing and guarantee terms →</a></p>
 </div>
 </section>
 <section style="padding: 80px 24px 112px">
-<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; background: #0F1F2A; color: #ffffff; border-radius: 28px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #9BE0EA">Owner portal</p>
-<h2 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 300; letter-spacing: -0.02em">Statements, approvals and documents, any time.</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #CBD5E1">Your owner portal runs on AppFolio. Sign in with the email we have on file.</p>
+<div class="s67">
+<div class="s68">
+<p class="s97">Owner portal</p>
+<h2 class="s56">Statements, approvals and documents, any time.</h2>
+<p class="s59">Your owner portal runs on AppFolio. Sign in with the email we have on file.</p>
 </div>
-<div style="display: flex; gap: 12px; flex-wrap: wrap">
-<a class="btn" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" style="min-height: 52px; padding: 0 26px; background: #ffffff; border-color: #ffffff; color: #0F1F2A" target="_blank" rel="noopener">Sign in to owner portal ↗</a>
-<a class="btn2" href="/pricing" style="min-height: 52px; padding: 0 26px; background: transparent; border-color: #3B5363; color: #ffffff">See pricing</a>
+<div class="s60">
+<a class="btn s69" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Sign in to owner portal ↗</a>
+<a class="btn2 s76" href="/pricing">See pricing</a>
 </div>
 </div>
 </section>
 
 </main>
 
-<footer style="background: #0F1F2A; color: #CBD5E1">
-<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; gap: 10px"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 18px; font-weight: 500; color: #ffffff">Birdhouse</span><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #9BE0EA">Property Management</span></span></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #AAB8C5">Locally owned residential property management in Wichita, Kansas.</p>
+<footer class="s20">
+<div class="s21">
+<div class="s22">
+<div class="s11"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span class="s6"><span class="s23">Birdhouse</span><span class="s24">Property Management</span></span></div>
+<p class="s25">Locally owned residential property management in Wichita, Kansas.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
+<div class="s1"><span class="s3">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
+<div class="s1"><span class="s3">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
+<div class="s1"><span class="s3">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
 <a class="fl" href="/blog">Blog</a></div>
 </div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #1F3542; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #94A3B8">
+<div class="s26">
 <span>© 2026 Birdhouse Property Management LLC</span>
 <span>Equal Housing Opportunity</span>
 </div>

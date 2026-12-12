@@ -16,9 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:#0F172A;background:#ffffff;-webkit-font-smoothing:antialiased}
 a{color:#0B6E82}a:hover{color:#08515F}
@@ -147,20 +145,21 @@ a{color:#0B6E82}a:hover{color:#08515F}
 </script>
 <script src="/track.js" defer></script>
 <style>.hph{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;box-sizing:border-box;font-size:15px;font-weight:500;color:#0B6E82;text-decoration:none;white-space:nowrap}.hph:hover{color:#08515F}@media (max-width:1160px){.hph span{display:none}}@media (max-width:800px){.hph{width:44px;justify-content:center;padding:0;border:1px solid #E2E8F0;border-radius:10px}}</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="width: 100%; background: #ffffff">
+<div class="s12">
 
-<header style="background: #ffffff; border-bottom: 1px solid #E6EDF0; position: relative; z-index: 5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
-<a href="/" style="display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: #0F172A">
+<header class="s13">
+<div class="s14">
+<a class="s15" href="/">
 <svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#1A9AB0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#1A9AB0" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em">Birdhouse</span><span style="font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #0B6E82">Property Management</span></span>
+<span class="s6"><span class="s16">Birdhouse</span><span class="s17">Property Management</span></span>
 </a>
 <a class="hph" href="tel:+13162472260" aria-label="Call Birdhouse at 316-247-2260"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>316-247-2260</span></a>
 <button class="mt" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
-<nav id="site-nav" aria-label="Main" style="display: flex; align-items: center; gap: 2px; flex-wrap: wrap">
+<nav class="s18" id="site-nav" aria-label="Main">
 <a class="nl" href="/pricing">Pricing</a>
 <a class="nl" href="/about">About Us</a>
 <a class="nl" href="/blog">Blog</a>
@@ -188,97 +187,97 @@ a{color:#0B6E82}a:hover{color:#08515F}
 <a href="/vendors#portal">Vendor portal</a>
 </div>
 </div>
-<a class="btn" href="/contact" style="margin-left: 8px">Contact Us</a>
+<a class="btn s19" href="/contact">Contact Us</a>
 </nav>
 </div>
 </header>
 <script>(function(){var h=document.querySelector('header'),b=h&&h.querySelector('.mt');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Menu');});})();</script>
 <main id="main">
 
-<section style="background: #F4FAFB; border-bottom: 1px solid #E6EDF0">
+<section class="s27">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Wichita property management</p>
+<p class="s9">Wichita property management</p>
 <h1 style="margin: 0; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.05; font-weight: 300; letter-spacing: -0.03em; color: #0F172A">Clear, local property management for Wichita homes.</h1>
 <p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.6; font-weight: 300; color: #475569">Birdhouse manages single-family homes and small rentals for owners who want straight answers, and for residents who want a landlord that responds.</p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 8px">
-<a class="btn" href="/owners" style="min-height: 52px; padding: 0 28px; font-size: 16px">I own a rental</a>
-<a class="btn2" href="/residents" style="min-height: 52px; padding: 0 28px; font-size: 16px">I'm a resident</a>
+<div class="s36">
+<a class="btn s49" href="/owners">I own a rental</a>
+<a class="btn2 s49" href="/residents">I'm a resident</a>
 </div>
-<a href="/rental-analysis" style="font-size: 15px; font-weight: 500; text-decoration: none">Or get a free rental analysis →</a>
+<a class="s65" href="/rental-analysis">Or get a free rental analysis →</a>
 </div>
 <div style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
 <div style="width: 100%; max-width: 440px; box-sizing: border-box; background: #ffffff; border: 1px solid #E2E8F0; border-radius: 24px; padding: 28px; box-shadow: 0 24px 60px rgba(15,31,42,0.08); display: flex; flex-direction: column; gap: 8px">
 <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid #EEF2F4">
-<div style="display: flex; align-items: center; gap: 10px">
+<div class="s11">
 <svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1A9AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#1A9AB0" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg>
-<span style="font-size: 15px; font-weight: 500">Owner portal</span>
+<span class="s96">Owner portal</span>
 </div>
 <span style="font-size: 12px; color: #64748B">Powered by AppFolio</span>
 </div>
 <div style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #EEF2F4">
 <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
-<div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 500">Monthly statement</div><div style="font-size: 13px; color: #64748B">Your statement is ready to view</div></div>
+<div class="s106"><div class="s96">Monthly statement</div><div class="s29">Your statement is ready to view</div></div>
 <span style="font-size: 12px; font-weight: 500; color: #0B6E82; background: #E8F7FA; padding: 4px 10px; border-radius: 999px">New</span>
 </div>
 <div style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid #EEF2F4">
 <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-3.9 5L4 16v4h4l7-7.1A4 4 0 1 0 15 4z"></path></svg></div>
-<div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 500">Maintenance request</div><div style="font-size: 13px; color: #64748B">HVAC check, vendor scheduled</div></div>
+<div class="s106"><div class="s96">Maintenance request</div><div class="s29">HVAC check, vendor scheduled</div></div>
 <span style="font-size: 12px; font-weight: 500; color: #334155; background: #F1F5F9; padding: 4px 10px; border-radius: 999px">Scheduled</span>
 </div>
 <div style="display: flex; align-items: center; gap: 14px; padding: 14px 0">
 <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 13l2 2 4-4"></path></svg></div>
-<div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 500">Lease renewal</div><div style="font-size: 13px; color: #64748B">Resident signed a 12-month renewal</div></div>
+<div class="s106"><div class="s96">Lease renewal</div><div class="s29">Resident signed a 12-month renewal</div></div>
 <span style="font-size: 12px; font-weight: 500; color: #0B6E82; background: #E8F7FA; padding: 4px 10px; border-radius: 999px">Signed</span>
 </div>
 </div>
 </div>
 </div>
-<div style="max-width: 1100px; margin: 0 auto; padding: 0 24px 64px"><img src="/images/wichita-skyline-night.jpg" alt="Downtown Wichita skyline and the Keeper of the Plains footbridge at night" width="1600" height="686" loading="eager" fetchpriority="high" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 60px rgba(15,31,42,0.12)"></div>
+<div class="s62"><img class="s63" src="/images/wichita-skyline-night-1600.webp" srcset="/images/wichita-skyline-night-800.webp 800w, /images/wichita-skyline-night-1600.webp 1600w" sizes="(max-width: 1148px) calc(100vw - 48px), 1100px" alt="Downtown Wichita skyline and the Keeper of the Plains footbridge at night" width="1600" height="686" loading="eager" fetchpriority="high"></div>
 </section>
 
 <section style="border-bottom: 1px solid #E6EDF0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 17px; font-weight: 500">Locally owned</div><div style="font-size: 14px; line-height: 1.55; color: #475569">Two Wichita partners, not a national franchise.</div></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 17px; font-weight: 500">Built for small portfolio owners</div><div style="font-size: 14px; line-height: 1.55; color: #475569">Small portfolios get full attention.</div></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 17px; font-weight: 500">Everything online</div><div style="font-size: 14px; line-height: 1.55; color: #475569">Statements, rent and maintenance requests in one portal.</div></div>
+<div class="s84"><div class="s95">Locally owned</div><div class="s107">Two Wichita partners, not a national franchise.</div></div>
+<div class="s84"><div class="s95">Built for small portfolio owners</div><div class="s107">Small portfolios get full attention.</div></div>
+<div class="s84"><div class="s95">Everything online</div><div class="s107">Statements, rent and maintenance requests in one portal.</div></div>
 </div>
 </section>
 
 <section>
 <div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">What we handle</p>
+<p class="s9">What we handle</p>
 <h2 style="margin: 0; font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.1; font-weight: 300; letter-spacing: -0.02em">Full-service management, explained plainly.</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/leasing" style="color: inherit; text-decoration: none">Leasing &amp; marketing</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Pricing, listing photos, syndication, showings and lease signing.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/tenant-screening" style="color: inherit; text-decoration: none">Tenant screening</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Credit, background, income and rental history, applied the same way to every applicant.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/rent-collection" style="color: inherit; text-decoration: none">Rent collection</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Online payments, late-fee enforcement and direct deposit to owners.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-3.9 5L4 16v4h4l7-7.1A4 4 0 1 0 15 4z"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/maintenance" style="color: inherit; text-decoration: none">Maintenance</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Requests through the portal, vetted local vendors and owner approval on larger repairs.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/rent-collection" style="color: inherit; text-decoration: none">Owner reporting</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Monthly statements, year-end 1099s and every document in your portal.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"></path></svg></div><h3 style="margin: 4px 0 0; font-size: 19px; font-weight: 500"><a href="/services/eviction-coverage" style="color: inherit; text-decoration: none">Eviction coverage</a></h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If it comes to that, we manage notices, filings and court dates for you.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></div><h3 class="s85"><a class="s86" href="/services/leasing">Leasing &amp; marketing</a></h3><p class="s8">Pricing, listing photos, syndication, showings and lease signing.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div><h3 class="s85"><a class="s86" href="/services/tenant-screening">Tenant screening</a></h3><p class="s8">Credit, background, income and rental history, applied the same way to every applicant.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></div><h3 class="s85"><a class="s86" href="/services/rent-collection">Rent collection</a></h3><p class="s8">Online payments, late-fee enforcement and direct deposit to owners.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-3.9 5L4 16v4h4l7-7.1A4 4 0 1 0 15 4z"></path></svg></div><h3 class="s85"><a class="s86" href="/services/maintenance">Maintenance</a></h3><p class="s8">Requests through the portal, vetted local vendors and owner approval on larger repairs.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><h3 class="s85"><a class="s86" href="/services/rent-collection">Owner reporting</a></h3><p class="s8">Monthly statements, year-end 1099s and every document in your portal.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"></path></svg></div><h3 class="s85"><a class="s86" href="/services/eviction-coverage">Eviction coverage</a></h3><p class="s8">If it comes to that, we manage notices, filings and court dates for you.</p></div>
 </div>
-<a href="/owners" style="font-size: 15px; font-weight: 500; text-decoration: none">See all owner services →</a>
+<a class="s65" href="/owners">See all owner services →</a>
 </div>
 </section>
 
-<section style="padding: 0 24px 112px">
+<section class="s37">
 <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
 <div style="background: #0F1F2A; color: #ffffff; border-radius: 28px; padding: 48px; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #9BE0EA">For owners</p>
-<h2 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 300; letter-spacing: -0.02em">Your rental, handled. Your questions, answered.</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #CBD5E1">See statements, approve repairs and download documents any time in your owner portal.</p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 8px">
+<p class="s97">For owners</p>
+<h2 class="s56">Your rental, handled. Your questions, answered.</h2>
+<p class="s59">See statements, approve repairs and download documents any time in your owner portal.</p>
+<div class="s36">
 <a class="btn" href="/rental-analysis" style="background: #ffffff; border-color: #ffffff; color: #0F1F2A">Free rental analysis</a>
 <a class="btn2" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" style="background: transparent; border-color: #3B5363; color: #ffffff" target="_blank" rel="noopener">Owner login ↗</a>
 </div>
 </div>
 <div style="background: #E8F7FA; border-radius: 28px; padding: 48px; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">For residents</p>
-<h2 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 300; letter-spacing: -0.02em">Find your next home. Pay rent in a minute.</h2>
+<p class="s9">For residents</p>
+<h2 class="s56">Find your next home. Pay rent in a minute.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #334155">Browse available rentals, pay online and submit maintenance requests from your phone.</p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 8px">
+<div class="s36">
 <a class="btn" href="/rentals">Available rentals</a>
 <a class="btn2" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent ↗</a>
 </div>
@@ -287,16 +286,16 @@ a{color:#0B6E82}a:hover{color:#08515F}
 </section>
 
 <section id="guarantees" style="background: #ffffff; border-top: 1px solid #E6EDF0">
-<div style="max-width: 1000px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px"><p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Our guarantees</p><h2 style="margin: 0; font-size: 36px; line-height: 1.12; font-weight: 300; letter-spacing: -0.02em">Written into every management agreement.</h2><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">These aren't marketing promises. They're in the contract you sign.</p></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">60-Day Money-Back Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Not satisfied in the first 60 days? Tell us in writing and we refund the management fees collected, up to $500.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">21-Day Leasing Goal</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">We aim to lease every rent-ready home within 21 days. That's our average.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">Leasing Fee Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If a resident we placed is evicted for nonpayment in the first 12 months, we waive the leasing fee on the next resident.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">$500 Eviction Assurance Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If a resident we placed must be evicted in the first 12 months, we pay up to $500 of the eviction fees and costs.</p></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 10px; background: #E8F7FA; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 17px; font-weight: 500">$1,000 Pet Protection Guarantee</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">If an approved resident's pet causes damage beyond the security deposit, we pay for repairs up to $1,000.</p></div></div>
+<div class="s108">
+<div class="s98"><p class="s9">Our guarantees</p><h2 class="s87">Written into every management agreement.</h2><p class="s66">These aren't marketing promises. They're in the contract you sign.</p></div>
+<div class="s109">
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">60-Day Money-Back Guarantee</h3><p class="s8">Not satisfied in the first 60 days? Tell us in writing and we refund the management fees collected, up to $500.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">21-Day Leasing Goal</h3><p class="s8">We aim to lease every rent-ready home within 21 days. That's our average.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">Leasing Fee Guarantee</h3><p class="s8">If a resident we placed is evicted for nonpayment in the first 12 months, we waive the leasing fee on the next resident.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">$500 Eviction Assurance Guarantee</h3><p class="s8">If a resident we placed must be evicted in the first 12 months, we pay up to $500 of the eviction fees and costs.</p></div></div>
+<div class="s38"><span class="s39"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><div class="s1"><h3 class="s40">$1,000 Pet Protection Guarantee</h3><p class="s8">If an approved resident's pet causes damage beyond the security deposit, we pay for repairs up to $1,000.</p></div></div>
 </div>
-<p style="margin: 0"><a href="/pricing#guarantees" style="font-size: 15px; font-weight: 500; text-decoration: none">See full pricing and guarantee terms →</a></p>
+<p class="s33"><a class="s65" href="/pricing#guarantees">See full pricing and guarantee terms →</a></p>
 </div>
 </section>
 <!-- ===== GOOGLE REVIEWS BANNER =====
@@ -316,26 +315,26 @@ a{color:#0B6E82}a:hover{color:#08515F}
 @media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.rv-list{padding-left:24px}.rv-list[aria-hidden="true"]{display:none}}
 </style>
 <div style="padding: 80px 0; display: flex; flex-direction: column; gap: 32px">
-<div style="width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 24px; box-sizing: border-box"><div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px"><p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6E82">Google reviews</p><h2 style="margin: 0; font-size: 36px; line-height: 1.12; font-weight: 300; letter-spacing: -0.02em">What Wichita owners and residents say.</h2><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569"><span style="color: #F5B301" aria-hidden="true">★★★★★</span> 5.0 stars from 9 Google reviews</p></div></div>
+<div style="width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 24px; box-sizing: border-box"><div class="s98"><p class="s9">Google reviews</p><h2 class="s87">What Wichita owners and residents say.</h2><p class="s66"><span style="color: #F5B301" aria-hidden="true">★★★★★</span> 5.0 stars from 9 Google reviews</p></div></div>
 <div class="rv-wrap">
 <div class="rv-track">
 <!-- COPY 1: the real list (read by screen readers) -->
 <ul class="rv-list">
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Birdhouse is top quality when it comes to property management. Their friendly service and honest work ethic makes it reassuring to have them managing our rental property while quickly handling any needs that arise. Highly recommend this professional team!</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Tisha B.</strong> · Owner</p></li>
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">As an out-of-state investor, I have a lot of comfort knowing my properties are being managed by the folks at Birdhouse. They have handled everything that has come their way, and I appreciate how well they communicate when it’s something they need my input on. Wichita investors, Birdhouse understands what your rental property needs and are incredible at delivering the level of service that allows you to sleep well at night.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Jessica L.</strong> · Owner</p></li>
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Birdhouse Property Management is my go to for residential property management. Highly responsive and professional. They treat every property like it’s their personal property. Living out of state I need that level of peace of mind knowing my investment is being protected.<br><br>I wouldn’t hesitate to have them handle my rental portfolio.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Jacob B.</strong> · Owner</p></li>
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">I've had the pleasure of knowing and working with Eric at Birdhouse Property Management for many years, and I can confidently recommend him to anyone looking for an experienced, knowledgeable, and trustworthy property manager in Wichita, Kansas.<br><br>Having spent over 22 years in the property management industry myself, I know firsthand what separates a good property manager from a great one. Eric brings a wealth of industry knowledge, professionalism, integrity, and a genuine commitment to doing what's best for property owners and their investments.<br><br>Whether you're a first-time landlord or an experienced real estate investor looking for reliable property management services in Wichita, I highly recommend Eric and Birdhouse Property Management. His experience, dedication, and understanding of the industry make him someone I would absolutely trust and recommend.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Sarah D.</strong> · Industry peer</p></li>
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">The most proactive management company I’ve ever had! Great folks, and definitely worth working with!</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">D'Angelo T.</strong> · Resident</p></li>
-<li class="card rv-card" tabindex="0"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Omg super polite and nice. He did so many things for me I can’t express my gratitude enough. Thank you Eric, you are the best.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Erika H.</strong> · Resident</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Birdhouse is top quality when it comes to property management. Their friendly service and honest work ethic makes it reassuring to have them managing our rental property while quickly handling any needs that arise. Highly recommend this professional team!</p><p class="s54"><strong class="s55">Tisha B.</strong> · Owner</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">As an out-of-state investor, I have a lot of comfort knowing my properties are being managed by the folks at Birdhouse. They have handled everything that has come their way, and I appreciate how well they communicate when it’s something they need my input on. Wichita investors, Birdhouse understands what your rental property needs and are incredible at delivering the level of service that allows you to sleep well at night.</p><p class="s54"><strong class="s55">Jessica L.</strong> · Owner</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Birdhouse Property Management is my go to for residential property management. Highly responsive and professional. They treat every property like it’s their personal property. Living out of state I need that level of peace of mind knowing my investment is being protected.<br><br>I wouldn’t hesitate to have them handle my rental portfolio.</p><p class="s54"><strong class="s55">Jacob B.</strong> · Owner</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">I've had the pleasure of knowing and working with Eric at Birdhouse Property Management for many years, and I can confidently recommend him to anyone looking for an experienced, knowledgeable, and trustworthy property manager in Wichita, Kansas.<br><br>Having spent over 22 years in the property management industry myself, I know firsthand what separates a good property manager from a great one. Eric brings a wealth of industry knowledge, professionalism, integrity, and a genuine commitment to doing what's best for property owners and their investments.<br><br>Whether you're a first-time landlord or an experienced real estate investor looking for reliable property management services in Wichita, I highly recommend Eric and Birdhouse Property Management. His experience, dedication, and understanding of the industry make him someone I would absolutely trust and recommend.</p><p class="s54"><strong class="s55">Sarah D.</strong> · Industry peer</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">The most proactive management company I’ve ever had! Great folks, and definitely worth working with!</p><p class="s54"><strong class="s55">D'Angelo T.</strong> · Resident</p></li>
+<li class="card rv-card" tabindex="0"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Omg super polite and nice. He did so many things for me I can’t express my gratitude enough. Thank you Eric, you are the best.</p><p class="s54"><strong class="s55">Erika H.</strong> · Resident</p></li>
 </ul>
 <!-- COPY 2: identical duplicate so the loop is seamless (hidden from screen readers) -->
 <ul class="rv-list" aria-hidden="true">
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Birdhouse is top quality when it comes to property management. Their friendly service and honest work ethic makes it reassuring to have them managing our rental property while quickly handling any needs that arise. Highly recommend this professional team!</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Tisha B.</strong> · Owner</p></li>
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">As an out-of-state investor, I have a lot of comfort knowing my properties are being managed by the folks at Birdhouse. They have handled everything that has come their way, and I appreciate how well they communicate when it’s something they need my input on. Wichita investors, Birdhouse understands what your rental property needs and are incredible at delivering the level of service that allows you to sleep well at night.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Jessica L.</strong> · Owner</p></li>
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Birdhouse Property Management is my go to for residential property management. Highly responsive and professional. They treat every property like it’s their personal property. Living out of state I need that level of peace of mind knowing my investment is being protected.<br><br>I wouldn’t hesitate to have them handle my rental portfolio.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Jacob B.</strong> · Owner</p></li>
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">I've had the pleasure of knowing and working with Eric at Birdhouse Property Management for many years, and I can confidently recommend him to anyone looking for an experienced, knowledgeable, and trustworthy property manager in Wichita, Kansas.<br><br>Having spent over 22 years in the property management industry myself, I know firsthand what separates a good property manager from a great one. Eric brings a wealth of industry knowledge, professionalism, integrity, and a genuine commitment to doing what's best for property owners and their investments.<br><br>Whether you're a first-time landlord or an experienced real estate investor looking for reliable property management services in Wichita, I highly recommend Eric and Birdhouse Property Management. His experience, dedication, and understanding of the industry make him someone I would absolutely trust and recommend.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Sarah D.</strong> · Industry peer</p></li>
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">The most proactive management company I’ve ever had! Great folks, and definitely worth working with!</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">D'Angelo T.</strong> · Resident</p></li>
-<li class="card rv-card"><p role="img" aria-label="5 out of 5 stars" style="margin: 0; font-size: 18px; letter-spacing: 2px; color: #F5B301">★★★★★</p><p class="rv-text" style="margin: 0; font-size: 15px; line-height: 1.6; color: #0F172A">Omg super polite and nice. He did so many things for me I can’t express my gratitude enough. Thank you Eric, you are the best.</p><p style="margin: auto 0 0; font-size: 14px; color: #475569"><strong style="font-weight: 600; color: #0F172A">Erika H.</strong> · Resident</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Birdhouse is top quality when it comes to property management. Their friendly service and honest work ethic makes it reassuring to have them managing our rental property while quickly handling any needs that arise. Highly recommend this professional team!</p><p class="s54"><strong class="s55">Tisha B.</strong> · Owner</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">As an out-of-state investor, I have a lot of comfort knowing my properties are being managed by the folks at Birdhouse. They have handled everything that has come their way, and I appreciate how well they communicate when it’s something they need my input on. Wichita investors, Birdhouse understands what your rental property needs and are incredible at delivering the level of service that allows you to sleep well at night.</p><p class="s54"><strong class="s55">Jessica L.</strong> · Owner</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Birdhouse Property Management is my go to for residential property management. Highly responsive and professional. They treat every property like it’s their personal property. Living out of state I need that level of peace of mind knowing my investment is being protected.<br><br>I wouldn’t hesitate to have them handle my rental portfolio.</p><p class="s54"><strong class="s55">Jacob B.</strong> · Owner</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">I've had the pleasure of knowing and working with Eric at Birdhouse Property Management for many years, and I can confidently recommend him to anyone looking for an experienced, knowledgeable, and trustworthy property manager in Wichita, Kansas.<br><br>Having spent over 22 years in the property management industry myself, I know firsthand what separates a good property manager from a great one. Eric brings a wealth of industry knowledge, professionalism, integrity, and a genuine commitment to doing what's best for property owners and their investments.<br><br>Whether you're a first-time landlord or an experienced real estate investor looking for reliable property management services in Wichita, I highly recommend Eric and Birdhouse Property Management. His experience, dedication, and understanding of the industry make him someone I would absolutely trust and recommend.</p><p class="s54"><strong class="s55">Sarah D.</strong> · Industry peer</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">The most proactive management company I’ve ever had! Great folks, and definitely worth working with!</p><p class="s54"><strong class="s55">D'Angelo T.</strong> · Resident</p></li>
+<li class="card rv-card"><p class="s52" role="img" aria-label="5 out of 5 stars">★★★★★</p><p class="rv-text s53">Omg super polite and nice. He did so many things for me I can’t express my gratitude enough. Thank you Eric, you are the best.</p><p class="s54"><strong class="s55">Erika H.</strong> · Resident</p></li>
 </ul>
 </div>
 </div>
@@ -343,13 +342,13 @@ a{color:#0B6E82}a:hover{color:#08515F}
 </div>
 </section>
 <!-- ===== END GOOGLE REVIEWS BANNER ===== -->
-<section style="background: #F4FAFB; border-top: 1px solid #E6EDF0; border-bottom: 1px solid #E6EDF0">
+<section class="s83">
 <div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; display: flex; flex-direction: column; gap: 48px">
 <h2 style="margin: 0; font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.1; font-weight: 300; letter-spacing: -0.02em">Getting started takes three steps.</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #0B6E82; padding-top: 24px"><span style="font-size: 14px; font-weight: 500; color: #0B6E82">01</span><h3 style="margin: 0; font-size: 21px; font-weight: 500">Request a rental analysis</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Tell us about your property. We'll send a rent estimate based on local comparables.</p></div>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #0B6E82; padding-top: 24px"><span style="font-size: 14px; font-weight: 500; color: #0B6E82">02</span><h3 style="margin: 0; font-size: 21px; font-weight: 500">Walk through and sign on</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">We visit the home, agree on terms and set up your owner portal.</p></div>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #0B6E82; padding-top: 24px"><span style="font-size: 14px; font-weight: 500; color: #0B6E82">03</span><h3 style="margin: 0; font-size: 21px; font-weight: 500">We manage, you get paid</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #475569">Leasing, rent, repairs and reporting, with a monthly statement in your inbox.</p></div>
+<div class="s110"><span class="s64">01</span><h3 class="s88">Request a rental analysis</h3><p class="s8">Tell us about your property. We'll send a rent estimate based on local comparables.</p></div>
+<div class="s110"><span class="s64">02</span><h3 class="s88">Walk through and sign on</h3><p class="s8">We visit the home, agree on terms and set up your owner portal.</p></div>
+<div class="s110"><span class="s64">03</span><h3 class="s88">We manage, you get paid</h3><p class="s8">Leasing, rent, repairs and reporting, with a monthly statement in your inbox.</p></div>
 </div>
 </div>
 </section>
@@ -357,54 +356,54 @@ a{color:#0B6E82}a:hover{color:#08515F}
 <section>
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; justify-content: space-between">
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 300; letter-spacing: -0.02em">Serving Wichita and nearby communities</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">We live and work here. Not sure if we cover your area? Just ask.</p>
+<h2 class="s77">Serving Wichita and nearby communities</h2>
+<p class="s66">We live and work here. Not sure if we cover your area? Just ask.</p>
 </div>
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px">
 <span style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px">Wichita</span>
-<a href="/areas/andover" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Andover</a>
-<a href="/areas/bel-aire" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Bel Aire</a>
-<a href="/areas/derby" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Derby</a>
-<a href="/areas/goddard" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Goddard</a>
-<a href="/areas/haysville" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Haysville</a>
-<a href="/areas/maize" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Maize</a>
-<a href="/areas/park-city" style="padding: 10px 18px; border: 1px solid #DCE5E9; border-radius: 999px; font-size: 15px; color: #0F172A; text-decoration: none">Park City</a>
+<a class="s80" href="/areas/andover">Andover</a>
+<a class="s80" href="/areas/bel-aire">Bel Aire</a>
+<a class="s80" href="/areas/derby">Derby</a>
+<a class="s80" href="/areas/goddard">Goddard</a>
+<a class="s80" href="/areas/haysville">Haysville</a>
+<a class="s80" href="/areas/maize">Maize</a>
+<a class="s80" href="/areas/park-city">Park City</a>
 </div>
 </div>
 </section>
 
-<section style="padding: 0 24px 112px">
-<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; background: #0B6E82; color: #ffffff; border-radius: 28px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 300; letter-spacing: -0.02em">What could your home rent for?</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9F2F6">Four fields, two minutes. A local manager sends a rent range and nearby comparables, no obligation.</p>
+<section class="s37">
+<div class="s71">
+<div class="s72">
+<h2 class="s73">What could your home rent for?</h2>
+<p class="s74">Four fields, two minutes. A local manager sends a rent range and nearby comparables, no obligation.</p>
 </div>
-<form name="free-rental-analysis" method="post" action="/thanks" data-netlify="true" netlify-honeypot="website" style="flex: 1 1 460px; min-width: 0; box-sizing: border-box; background: #ffffff; border-radius: 24px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<form class="s75" name="free-rental-analysis" method="post" action="/thanks" data-netlify="true" netlify-honeypot="website">
 <input type="hidden" name="form-name" value="free-rental-analysis">
 <p hidden><label>Leave blank<input name="website"></label></p>
-<label class="fld" style="grid-column: 1 / -1">Property address<input type="text" required name="address" autocomplete="street-address"></label>
-<label class="fld" style="grid-column: 1 / -1">Full name<input type="text" required name="name" autocomplete="name"></label>
+<label class="fld s28">Property address<input type="text" required name="address" autocomplete="street-address"></label>
+<label class="fld s28">Full name<input type="text" required name="name" autocomplete="name"></label>
 <label class="fld">Phone<input type="tel" required name="phone" autocomplete="tel"></label>
 <label class="fld">Email<input type="email" required name="email" autocomplete="email"></label>
-<div style="grid-column: 1 / -1; display: flex; justify-content: flex-end; padding-top: 4px"><button class="btn" type="submit" style="min-height: 52px; padding: 0 28px; font-size: 16px">Get my free analysis</button></div>
+<div class="s58"><button class="btn s49" type="submit">Get my free analysis</button></div>
 </form>
 </div>
 </section>
 
 </main>
 
-<footer style="background: #0F1F2A; color: #CBD5E1">
-<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; align-items: center; gap: 10px"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 18px; font-weight: 500; color: #ffffff">Birdhouse</span><span style="font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #9BE0EA">Property Management</span></span></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #AAB8C5">Locally owned residential property management in Wichita, Kansas.</p>
+<footer class="s20">
+<div class="s21">
+<div class="s22">
+<div class="s11"><svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="#7FD3DF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="scale(0.05714) translate(-156 -368)" fill="#7FD3DF" stroke="none"><path d="M577 466L985 754V898C900 812 760 712 577 578C394 712 254 815 168 903V754Z"></path><path d="M275 886C330 905 380 920 405 922C470 916 540 890 575 840C590 815 610 745 683 747C725 748 752 770 766 800C785 803 802 809 818 818C800 826 783 834 768 843C758 860 755 885 757 910C762 1020 680 1110 565 1108C480 1107 410 1060 376 1012L386 1000C330 985 280 930 275 886Z"></path></g></svg><span class="s6"><span class="s23">Birdhouse</span><span class="s24">Property Management</span></span></div>
+<p class="s25">Locally owned residential property management in Wichita, Kansas.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DF; padding-bottom: 8px">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
+<div class="s1"><span class="s3">Owners</span><a class="fl" href="/owners">Services</a><a class="fl" href="/pricing">Pricing</a><a class="fl" href="/rental-analysis">Free rental analysis</a><a class="fl" href="https://birdhousemanagement.appfolio.com/oportal/users/log_in" target="_blank" rel="noopener">Owner portal ↗</a></div>
+<div class="s1"><span class="s3">Residents</span><a class="fl" href="/rentals">Available rentals</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Pay rent online ↗</a><a class="fl" href="https://birdhousemanagement.appfolio.com/connect/users/sign_in" target="_blank" rel="noopener">Resident portal ↗</a><a class="fl" href="/residents">Residents Hub</a></div>
+<div class="s1"><span class="s3">Contact</span><a class="fl" href="tel:+13162472260">316-247-2260</a><a class="fl" href="mailto:contact@birdhouse-management.com">contact@birdhouse-management.com</a><a class="fl" href="https://g.page/r/Cf0rXYwIvL06EAI/review" target="_blank" rel="noopener">Review us on Google ↗</a><a class="fl" href="/vendors">Vendor Hub</a><a class="fl" href="/about">About us</a>
 <a class="fl" href="/blog">Blog</a></div>
 </div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #1F3542; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #94A3B8">
+<div class="s26">
 <span>© 2026 Birdhouse Property Management LLC</span>
 <span>Equal Housing Opportunity</span>
 </div>
